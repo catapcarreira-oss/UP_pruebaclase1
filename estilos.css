@@ -1,0 +1,402 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1b1b1b;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header,
+main,
+footer{
+    width: 760px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header{
+    background-color: #e8ddd1;
+    padding: 14px 18px;
+    border-bottom: 2px solid #333333;
+}
+
+.logo{
+    display: inline-block;
+    width: 170px;
+    vertical-align: middle;
+}
+
+.logo p{
+    color: #82131d;
+    font-size: 18px;
+}
+
+nav{
+    display: inline-block;
+    width: 540px;
+    text-align: right;
+    vertical-align: middle;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav li{
+    display: inline-block;
+    margin-left: 22px;
+}
+
+nav a{
+    color: #111111;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.activo{
+    border-bottom: 3px solid #82131d;
+}
+
+/* HERO */
+
+.hero{
+    background-color: #e8ddd1;
+    padding: 25px 28px;
+    position: relative;
+}
+
+.hero-texto{
+    display: inline-block;
+    width: 240px;
+    vertical-align: middle;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-texto h1{
+    color: #82131d;
+    font-size: 55px;
+    line-height: 54px;
+}
+
+.hero-texto p{
+    margin-top: 12px;
+    margin-bottom: 18px;
+    width: 220px;
+    font-size: 14px;
+}
+
+.hero-texto a{
+    display: inline-block;
+    background-color: #12395c;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-size: 13px;
+}
+
+.hero-imagen{
+    display: inline-block;
+    width: 420px;
+    vertical-align: middle;
+    position: relative;
+}
+
+.img-martin{
+    width: 500px;
+
+    position: absolute;
+
+    right: -65px;
+    top: -95px;
+}
+
+.img-estrellas-color{
+    width: 100px;
+    position: absolute;
+    right: 75px;
+    top: 18px;
+}
+
+/* REFERENTES */
+
+.referentes{
+    background-color: #82131d;
+    padding: 18px 28px;
+    position: relative;
+}
+
+.referentes h2{
+    color: white;
+    font-size: 40px;
+    line-height: 40px;
+    border-bottom: 5px solid #f0b000;
+    display: inline-block;
+}
+
+.referentes p{
+    color: white;
+    margin-top: 8px;
+    margin-bottom: 14px;
+    width: 500px;
+    font-size: 14px;
+}
+
+.tarjeta{
+    width: 150px;
+    background-color: #f0b000;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 8px;
+}
+
+.tarjeta h3{
+    color: #82131d;
+    font-size: 15px;
+    margin: 8px;
+}
+
+.tarjeta p{
+    color: #111111;
+    font-size: 10px;
+    width: 130px;
+    margin: 8px;
+}
+
+/* TARJETAS REFERENTES */
+
+.tarjeta{
+    width: 150px;
+    background-color: #f0b000;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 8px;
+    overflow: hidden;
+}
+
+/* SPIELBERG */
+.img-spielberg{
+    width: auto;
+    height: 105px;
+    position: relative;
+    left: 00px;
+}
+
+/* NOLAN */
+.img-nolan{
+    width: auto;
+    height: 105px;
+    position: relative;
+    left: -5px;
+}
+
+/* KUBRICK */
+.img-kubrick{
+    width: auto;
+    height: 105px;
+    position: relative;
+    left: -8px;
+}
+
+/* HITCHCOCK */
+.img-hitchcock{
+    width: auto;
+    height: 105px;
+    position: relative;
+    left: 00px;
+}
+/* PALETAS */
+
+.paleta{
+    list-style: none;
+    margin-left: 8px;
+    margin-bottom: 8px;
+}
+
+.paleta li{
+    width: 33px;
+    height: 18px;
+    background-color: #12395c;
+    border-radius: 20px;
+    display: inline-block;
+    border: 2px solid #111111;
+}
+
+.img-estrellas-fondo{
+    width: 120px;
+    position: absolute;
+    right: 10px;
+    top: 04px;
+}
+
+/* INSPIRATE */
+
+.inspirate{
+    background-color: #e8ddd1;
+    padding: 20px 28px;
+}
+
+.texto-inspirate{
+    display: inline-block;
+    width: 340px;
+    vertical-align: middle;
+}
+
+.texto-inspirate h2{
+    color: #111111;
+    font-size: 40px;
+    line-height: 40px;
+    border-bottom: 5px solid #82131d;
+    display: inline-block;
+}
+
+.texto-inspirate h3{
+    color: #82131d;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+.texto-inspirate p{
+    margin-top: 8px;
+    width: 330px;
+    font-size: 14px;
+}
+
+.quiz{
+    width: 330px;
+    height: 120px;
+    display: inline-block;
+    margin-left: 28px;
+    vertical-align: middle;
+    position: relative;
+    background-color: #333333;
+}
+
+.img-cinema{
+    width: 330px;
+    height: 120px;
+}
+
+.quiz a{
+    background-color: #82131d;
+    color: white;
+    text-decoration: none;
+    padding: 14px 18px;
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    font-size: 13px;
+}
+
+/* EDITORIAL */
+
+.editorial{
+    background-color: #1f4168;
+    padding: 22px 28px 45px 28px;
+    position: relative;
+}
+
+.editorial h2{
+    color: white;
+    font-size: 40px;
+    line-height: 40px;
+    border-bottom: 5px solid #f0b000;
+    display: inline-block;
+}
+
+.editorial p{
+    color: white;
+    margin-top: 8px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.contenedor-editorial{
+    background-color: #f0b000;
+    padding: 12px;
+}
+
+/* CARDS */
+
+.michael-card,
+.mandalorian-card,
+.devil-card,
+.obsesion-card{
+    width: 155px;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 10px;
+}
+
+.obsesion-card{
+    margin-right: 0;
+}
+
+/* IMÁGENES */
+
+.img-michael{
+    width: 155px;
+    height: auto;
+}
+
+.img-mandalorian{
+    width: 155px;
+    height: auto;
+}
+
+.img-devil{
+    width: 155px;
+    height: auto;
+}
+
+.img-obsesion{
+    width: 155px;
+    height: auto;
+}
+
+/* TÍTULOS */
+
+.michael-card h3,
+.mandalorian-card h3,
+.devil-card h3,
+.obsesion-card h3{
+    color: #12395c;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 8px;
+    line-height: 15px;
+}
+
+/* DECORACIONES */
+
+.img-estrella-azul{
+    width: 55px;
+    position: absolute;
+    left: 18px;
+    bottom: 12px;
+}
+
+.img-megafono{
+    width: 140px;
+    position: absolute;
+    right: 35px;
+    top: 10px;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #82131d;
+    padding: 14px;
+}
+
+footer p{
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
